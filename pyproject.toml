@@ -1,0 +1,7 @@
+[project]
+name = "txg"
+version = "0.1.0"
+description = "TXG — spatial text graph format and toolkit for smart text selection on rendered documents"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
